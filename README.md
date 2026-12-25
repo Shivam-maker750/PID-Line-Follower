@@ -16,6 +16,8 @@ An ESP32-based line-following robot using an eight-channel RLS-08 IR sensor arra
 - L298N motor driver
 - Two DC geared motors
 - Robot chassis and power supply
+- 2*N20 Motors
+
 
 ## Pin Configuration
 | Component | ESP32 GPIO |
@@ -23,6 +25,10 @@ An ESP32-based line-following robot using an eight-channel RLS-08 IR sensor arra
 | Sensors 1–8 | 13, 35, 14, 25, 27, 26, 33, 32 |
 | ENA, IN1, IN2 | 5, 18, 19 |
 | ENB, IN3, IN4 | 23, 21, 22 |
+
+## Circuit Diagram
+[View the ESP32, L298N, RLS-08 and N20 motor wiring diagram](lfr-circuit-diagram.pdf)
+
 
 ## PID Parameters
 - Kp = 25
